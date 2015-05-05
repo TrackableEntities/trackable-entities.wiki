@@ -1,1 +1,1 @@
-### Trackable Entities Documentation
+### Welcome to Trackable Entities!
